@@ -1,0 +1,125 @@
+{
+  "siteUrl": "https://pintu903.github.io",
+  "profile": {
+    "name": "Pintu Kumar",
+    "role": "Java Backend Engineer",
+    "summary": "I build Java backend systems for real-time workloads, from concurrent order processing to Spring Boot APIs and cloud deployments.",
+    "location": "New Delhi, India",
+    "email": "thepintukumarr@gmail.com",
+    "phone": "+91 87449 41083",
+    "github": "https://github.com/pintu903",
+    "linkedin": "https://www.linkedin.com/in/pintukumarr/",
+    "resume": {
+      "url": "https://drive.google.com/file/d/1kqiD5G8uq5eNI05Twz-TjCTSRy9ITcWH/view?usp=sharing",
+      "file": "download/Pintu_Kumar_Resume.pdf"
+    }
+  },
+  "projects": [
+    {
+      "slug": "replicate-trader",
+      "title": "Replicate Trader",
+      "category": "Trading platform",
+      "description": "A Polymarket-based platform that collects trader activity and balances, then processes trades concurrently across multiple traders.",
+      "image": "images/project/replicate-trader.jpg",
+      "imageAlt": "Green data streams entering a translucent processing plane and fanning into parallel paths",
+      "tags": ["Polymarket APIs", "Infura", "Scheduled jobs", "Concurrency"],
+      "sections": [
+        {
+          "title": "Market and account data",
+          "body": "I integrated multiple Polymarket APIs and used scheduled jobs to fetch recent activity, trade history, and user balances. I integrated Infura to retrieve live on-chain trader balances and make them available to the platform’s internal trading decisions."
+        },
+        {
+          "title": "Concurrent trade processing",
+          "body": "I built concurrent trade processing so the platform could handle multiple traders and their trading activity in parallel. The allocation logic used profit-based weights to distribute trades across traders."
+        }
+      ],
+      "flow": ["Fetch Polymarket activity, history, and balances", "Read on-chain trader balances through Infura", "Apply profit-based allocation weights", "Process trades concurrently"]
+    },
+    {
+      "slug": "betting-exchange-simulator",
+      "title": "Betting Exchange Simulator",
+      "category": "Exchange simulation",
+      "description": "A real-time simulator for market events, automated orders, and order matching, built to test exchange behavior independently of a live service.",
+      "image": "images/project/betting-exchange-simulator.jpg",
+      "imageAlt": "Cyan and violet order streams converging on a glass matching core",
+      "tags": ["Event replay", "Order matching", "Order lifecycle", "Concurrency"],
+      "sections": [
+        {
+          "title": "Market event simulation",
+          "body": "I built an event simulation engine that reads predefined, file-based data and broadcasts market updates in real time. Those updates drive changing market conditions for multiple simulated traders."
+        },
+        {
+          "title": "Automated order lifecycle",
+          "body": "I built automated trading logic that places, modifies, and cancels orders in response to configurable conditions and market events. The simulator supports concurrent order processing across traders."
+        },
+        {
+          "title": "Matching and execution",
+          "body": "I developed the matching engine to match opposing orders, manage executions, and handle cancellations as they occur. Together, event replay and order matching make it possible to test and validate realistic exchange workflows without connecting to a live exchange."
+        }
+      ],
+      "flow": ["Replay predefined market events", "Broadcast live updates to simulated traders", "Place, modify, or cancel orders", "Match opposing orders and process executions"]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Avarna Technology LLP",
+      "role": "Software Engineer",
+      "start": "2023-05",
+      "end": "2026-01",
+      "location": "Remote, India",
+      "highlights": [
+        "Built a high-frequency, real-time order management system in Java, integrating Betfair APIs and using multithreading to process market events and order executions in parallel.",
+        "Designed asynchronous WebSocket messaging for market updates and order state changes, using thread-safe data structures and synchronization to handle concurrent workloads.",
+        "Built and maintained modular backend services with Java EE, Servlets, and REST APIs.",
+        "Built a simulator that emulated Betfair order books and ran multiple markets in parallel to back-test, stress-test, and validate order management logic."
+      ]
+    },
+    {
+      "company": "Masai Labs",
+      "role": "Software Developer",
+      "start": "2022-12",
+      "end": "2023-04",
+      "location": "Remote, India",
+      "highlights": [
+        "Owned backend architecture and delivery for Masai Learn and Gradigi, building REST services with Java, Spring Boot, Hibernate, and MySQL.",
+        "Implemented JWT-based authentication with Spring Security and worked with frontend and product teammates to ship features.",
+        "Containerized and deployed services using Docker and AWS EC2, with Nginx for reverse proxying and load balancing."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "title": "Java & APIs",
+      "items": ["Java", "Spring Boot", "Java EE", "REST APIs", "WebSockets", "Spring Security", "Hibernate"]
+    },
+    {
+      "title": "Data & messaging",
+      "items": ["MySQL", "MongoDB", "Redis", "Apache Kafka", "RabbitMQ", "Data modeling"]
+    },
+    {
+      "title": "Cloud & delivery",
+      "items": ["AWS EC2", "Docker", "Linux", "Nginx", "Git", "CI/CD"]
+    },
+    {
+      "title": "Systems & testing",
+      "items": ["Concurrent processing", "Event-driven design", "Microservices", "API testing", "Integration testing", "Postman"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+      "program": "B.Tech in Computer Science",
+      "location": "Lucknow, Uttar Pradesh",
+      "start": "2023-08",
+      "end": "2027-03",
+      "expected": true
+    },
+    {
+      "institution": "Masai School",
+      "program": "Full Stack Web Development",
+      "location": "Bengaluru, India",
+      "start": "2022-01",
+      "end": "2022-11"
+    }
+  ]
+}

@@ -1,34 +1,20 @@
-# 🌟 Portfolio — Pintu Kumar
+# Pintu Kumar · Java Backend Engineer
 
-Welcome! This is my **personal portfolio website** where I showcase my skills, resume, projects, and more.  
-It’s built using **HTML, CSS, and JavaScript** and designed to reflect my work as a backend-focused software engineer. :contentReference[oaicite:1]{index=1}
+A static portfolio with experience, education, and two project case studies.
 
----
+## Preview
 
-## 🚀 About
+Open `index.html` in a browser. The checked-in pages work without a server or JavaScript.
 
-This repository contains my **professional portfolio site**, featuring:
+## Update
 
-- My resume and experience
-- Skills and tech stack
-- Projects I’ve worked on
-- Contact information
+Edit `content/portfolio.json` to update profile details, the timeline, skills, and case studies. The résumé button opens the Google Drive link in `profile.resume.url`. The direct PDF URL uses the file in `profile.resume.file`.
 
-The site is designed to be clean, responsive, and easy to navigate — perfect for recruiters or collaborators checking out my work. :contentReference[oaicite:2]{index=2}
+With Node.js 22 or newer, regenerate and check the pages:
 
----
+```sh
+node scripts/build.mjs
+node scripts/build.mjs --check
+```
 
-## 🧠 Tech Stack
-
-The project is built with:
-
-- **HTML5**
-- **CSS3**
-- **JavaScript**
-
-It’s a static site that can easily be hosted using GitHub Pages. :contentReference[oaicite:3]{index=3}
-
----
-
-## 📁 Repository Structure
-
+Include the content and regenerated pages in the same commit. The GitHub Pages workflow checks those pages and builds a clean `_site` artifact containing the public HTML and its referenced assets.
