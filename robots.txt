@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pintu903.github.io/sitemap.xml
